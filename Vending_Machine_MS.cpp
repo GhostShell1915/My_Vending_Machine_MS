@@ -20,10 +20,10 @@ private:
     std::string name;      // Name of the item
     double price_gbp;      // Price in GBP
     int stock;             // Available stock
-    std::string category;  // Category for organization (e.g., Hot Drinks, Cold Drinks, Snacks)
+    std::string category;  // Category for organisation (e.g., Hot Drinks, Cold Drinks, Snacks)
 
 public:
-    // Constructor to initialize item properties
+    // Constructor to initialise item properties
     Item(std::string n, double p, int s, std::string cat) : name(n), price_gbp(p), stock(s), category(cat) {}
 
     // Getter for name
@@ -55,7 +55,7 @@ private:
     std::map<std::string, std::vector<std::string>> suggestions; // Map for purchase suggestions based on category
     std::map<Currency, double> gbp_to_currency_rates; // Exchange rates: GBP to currency (e.g., 1 GBP = x USD)
 
-    // Function to initialize items with given list
+    // Function to initialise items with given list
     void initializeItems() {
         // Hot Drinks (prices now in GBP, kept numerical values same for simplicity)
         items.emplace_back("Hot Chocolate", 2.50, 10, "Hot Drinks");
@@ -79,7 +79,7 @@ private:
         items.emplace_back("Bounty", 1.50, 20, "Snacks");
     }
 
-    // Function to initialize suggestions
+    // Function to initialise suggestions
     void initializeSuggestions() {
         // If buying a hot drink, suggest snacks
         suggestions["Hot Drinks"] = {"Popcorn", "Snickers", "Mars", "Bounty"};
